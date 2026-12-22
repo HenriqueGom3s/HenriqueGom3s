@@ -1,8 +1,6 @@
 <img src="assets/perfil-capa.png" alt="Henrique Maciel, desenvolvedor web" width="100%">
 
-Estudante de ADS. Transformo problemas do dia a dia em aplicações web com JavaScript e Supabase.
-
-Estou aberto a conversar sobre desenvolvimento, projetos e novas oportunidades.
+Olá! Sou o Henrique, estudante de Análise e Desenvolvimento de Sistemas. Gosto de observar um problema do dia a dia e transformar a solução em uma aplicação que as pessoas consigam usar.
 
 **[LinkedIn](https://www.linkedin.com/in/henriquemaci3l)** · **[henriquegomes.tec@gmail.com](mailto:henriquegomes.tec@gmail.com)**
 
